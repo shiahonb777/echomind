@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+build/
+dist/
+
+# Virtualenvs
+.venv/
+venv/
+
+# Test / dev caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# OS
+.DS_Store
+
+# Project artifacts
+data_cache/
+*.pt
+*.ckpt
+
+# Run outputs (keep only the canonical reproduction artifacts checked in;
+# anything else under runs/ is local experimentation and should stay
+# out of source control)
+runs/*
+!runs/bench/
+runs/bench/*
+!runs/bench/README.md
+!runs/bench/honest_R12_fair.json
+!runs/bench/scaling_full_recipe.json
+!runs/bench/scaling_law_findings.md
+!runs/bench/L4_b2_R12full_icl.json
+!runs/bench/R13_vs_R12.md
